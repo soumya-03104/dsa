@@ -75,6 +75,7 @@ void print_array_queue(ArrayQueue *queue) {
         if (count < queue->size - 1) {
             printf(", ");
         }
+        // maintains circular buffer while accessing / printing
         i = (i + 1) % queue->capacity;
     }
     printf("\n");
