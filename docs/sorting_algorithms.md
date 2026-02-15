@@ -362,7 +362,19 @@ This still gives **O(n log n)** on average.
 
 ---
 
-## 4. Bucket Sort
+## 5. Bucket Sort
+
+### Explanation
+
+Bucket Sort distributes elements into a number of buckets, sorts each bucket individually (using another sorting algorithm), then concatenates the buckets.
+
+**Key Idea:** If you can group similar elements together, sorting smaller groups is faster than sorting everything at once.
+
+**How it works:**
+1. Create n empty buckets
+2. For each element, compute which bucket it belongs to and insert it
+3. Sort each bucket (typically with insertion sort)
+4. Concatenate all buckets in order
 
 ### Code
 
@@ -450,7 +462,21 @@ void bucket_sort(int arr[], int n) {
 
 ---
 
-## 5. Radix Sort
+## 6. Radix Sort
+
+### Explanation
+
+Radix Sort is a non-comparative sorting algorithm that sorts numbers digit by digit, starting from the least significant digit to the most significant digit.
+
+**Key Idea:** Instead of comparing numbers directly, sort by each digit position using counting sort.
+
+**How it works:**
+1. Find the maximum number to determine number of digits
+2. For each digit position (ones, tens, hundreds...):
+   - Count occurrences of each digit (0-9)
+   - Convert to cumulative positions
+   - Place elements in correct positions
+3. After processing all digits, array is sorted
 
 ### Code
 
@@ -548,6 +574,7 @@ where:
 
 | Algorithm | Best | Average | Worst | Space | Stable? |
 |-----------|------|---------|-------|-------|---------|
+| Bubble Sort | O(n) | O(n²) | O(n²) | O(1) | Yes |
 | Insertion Sort | O(n) | O(n²) | O(n²) | O(1) | Yes |
 | Merge Sort | O(n log n) | O(n log n) | O(n log n) | O(n) | Yes |
 | Quick Sort | O(n log n) | O(n log n) | O(n²) | O(log n) | No |
@@ -562,6 +589,7 @@ where:
 
 | Algorithm | Best Use Case |
 |-----------|---------------|
+| **Bubble Sort** | Educational purposes, detecting already-sorted arrays, very small datasets |
 | **Insertion Sort** | Small arrays, nearly sorted data, online sorting |
 | **Merge Sort** | Guaranteed O(n log n), external sorting, linked lists |
 | **Quick Sort** | In-place sorting, cache efficiency, average case performance |
