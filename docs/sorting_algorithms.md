@@ -145,7 +145,18 @@ void insertion_sort(int arr[], int n) {
 
 ---
 
-## 2. Merge Sort
+## 3. Merge Sort
+
+### Explanation
+
+Merge Sort is a divide-and-conquer algorithm that recursively splits the array in half, sorts each half, then merges the sorted halves back together.
+
+**Key Idea:** It's easier to merge two already-sorted arrays than to sort one unsorted array.
+
+**How it works:**
+1. Divide the array into two halves
+2. Recursively sort each half
+3. Merge the two sorted halves into one sorted array
 
 ### Code
 
@@ -255,7 +266,19 @@ T(n) = n × log₂(n) = O(n log n)
 
 ---
 
-## 3. Quick Sort
+## 4. Quick Sort
+
+### Explanation
+
+Quick Sort is another divide-and-conquer algorithm that picks a "pivot" element and partitions the array around it — smaller elements go left, larger go right — then recursively sorts the partitions.
+
+**Key Idea:** A pivot in its final position divides the problem into two independent subproblems.
+
+**How it works:**
+1. Choose a pivot element (last, first, random, or median)
+2. Partition: move smaller elements left of pivot, larger right
+3. Pivot is now in its final sorted position
+4. Recursively apply to left and right partitions
 
 ### Code
 
